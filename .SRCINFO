@@ -1,0 +1,16 @@
+pkgbase = fcitx5-chewing-fuzzy
+	pkgdesc = Chewing Wrapper for Fcitx5 with extra libchewing options (fuzzy conversion engine, auto-learn, etc.)
+	pkgver = 5.1.13.r3.gdd7fc90
+	pkgrel = 1
+	url = https://github.com/copy0401/fcitx5-chewing-fuzzy
+	arch = x86_64
+	license = LGPL-2.1-or-later
+	makedepends = extra-cmake-modules
+	makedepends = ninja
+	depends = fcitx5
+	depends = libchewing
+	options = !strip
+	source = git+https://github.com/copy0401/fcitx5-chewing-fuzzy.git
+	sha512sums = SKIP
+
+pkgname = fcitx5-chewing-fuzzy
