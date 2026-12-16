@@ -18,7 +18,7 @@
 # name string literals that fcitx5 needs to persist the addon configuration.
 
 pkgname=fcitx5-chewing-fuzzy
-pkgver=5.1.13.r270.ga676bcb
+pkgver=5.1.13.r271.gef436c5
 pkgrel=1
 pkgdesc="Chewing Wrapper for Fcitx5 with extra libchewing options (fuzzy conversion engine, auto-learn, etc.)"
 arch=('x86_64')
