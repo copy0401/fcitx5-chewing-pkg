@@ -18,7 +18,7 @@
 # name string literals that fcitx5 needs to persist the addon configuration.
 
 pkgname=fcitx5-chewing-fuzzy
-pkgver=5.1.13.r3.gdd7fc90
+pkgver=5.1.13.r6.gb2b276e
 pkgrel=1
 pkgdesc="Chewing Wrapper for Fcitx5 with extra libchewing options (fuzzy conversion engine, auto-learn, etc.)"
 arch=('x86_64')
@@ -29,6 +29,11 @@ makedepends=('extra-cmake-modules' 'ninja')
 options=('!strip')
 source=("git+https://github.com/copy0401/fcitx5-chewing-fuzzy.git")
 sha512sums=('SKIP')
+
+pkgver() {
+  cd "$srcdir/fcitx5-chewing-fuzzy"
+  printf "%s.r%s.g%s" "$(git describe --abbrev=0 --tags | sed 's/^v//')" "$(git rev-list --count HEAD)" "$(git rev-parse --short=7 HEAD)"
+}
 
 build() {
   cd "$srcdir/fcitx5-chewing-fuzzy"

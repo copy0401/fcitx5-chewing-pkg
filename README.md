@@ -54,6 +54,9 @@ The package is named `fcitx5-chewing-fuzzy` so it does not collide with the stoc
 Restart or reload fcitx5, then open the input method settings and select **Chewing**. The
 extra options are under the new entries in the Chewing configuration page.
 
+**Ctrl + .** toggles fullwidth / halfwidth (the stock libchewing shift+space toggle is
+disabled to avoid conflicting with the fcitx5 `chttrans` addon).
+
 ## Files
 
 - `PKGBUILD` – Arch build recipe
