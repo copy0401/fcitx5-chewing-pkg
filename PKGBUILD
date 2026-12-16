@@ -18,7 +18,7 @@
 # name string literals that fcitx5 needs to persist the addon configuration.
 
 pkgname=fcitx5-chewing-fuzzy
-pkgver=5.1.13.r6.gb2b276e
+pkgver=5.1.13.r269.gb2b276e
 pkgrel=1
 pkgdesc="Chewing Wrapper for Fcitx5 with extra libchewing options (fuzzy conversion engine, auto-learn, etc.)"
 arch=('x86_64')
@@ -32,7 +32,12 @@ sha512sums=('SKIP')
 
 pkgver() {
   cd "$srcdir/fcitx5-chewing-fuzzy"
-  printf "%s.r%s.g%s" "$(git describe --abbrev=0 --tags | sed 's/^v//')" "$(git rev-list --count HEAD)" "$(git rev-parse --short=7 HEAD)"
+  # The git+ source does not fetch tags, so git describe may fail; fall back
+  # to the last known upstream version when no tag is available.
+  local base
+  base="$(git describe --abbrev=0 --tags 2>/dev/null | sed 's/^v//')"
+  [ -z "$base" ] && base="5.1.13"
+  printf "%s.r%s.g%s" "$base" "$(git rev-list --count HEAD)" "$(git rev-parse --short=7 HEAD)"
 }
 
 build() {
