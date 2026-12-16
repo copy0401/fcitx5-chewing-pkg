@@ -1,6 +1,6 @@
 pkgbase = fcitx5-chewing-fuzzy
 	pkgdesc = Chewing Wrapper for Fcitx5 with extra libchewing options (fuzzy conversion engine, auto-learn, etc.)
-	pkgver = 5.1.13.r269.gb2b276e
+	pkgver = 5.1.13.r270.ga676bcb
 	pkgrel = 1
 	url = https://github.com/copy0401/fcitx5-chewing-fuzzy
 	arch = x86_64

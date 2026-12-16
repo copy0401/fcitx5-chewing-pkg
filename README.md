@@ -55,7 +55,8 @@ Restart or reload fcitx5, then open the input method settings and select **Chewi
 extra options are under the new entries in the Chewing configuration page.
 
 **Ctrl + .** toggles fullwidth / halfwidth (the stock libchewing shift+space toggle is
-disabled to avoid conflicting with the fcitx5 `chttrans` addon).
+disabled to avoid conflicting with the fcitx5 `chttrans` addon). This key is
+**configurable** in the Chewing settings page (`Fullwidth/Halfwidth toggle key`).
 
 ## Files
 
